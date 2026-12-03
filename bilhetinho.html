@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5f5">
+  <title>Um bilhetinho para Cristal ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="bilhetinho">
+  <header class="site-header">
+    <a class="brand" href="index.html">💎 Cristal</a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="amorzinho.html">Carinho</a>
+      <a href="bilhetinho.html" aria-current="page">Bilhetinho</a>
+      <a href="contador.html">Nosso tempo</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="card" aria-labelledby="title">
+      <p class="eyebrow">entrega especial para Cristal</p>
+      <span class="hero-heart" aria-hidden="true">💌</span>
+      <h1 id="title">Um bilhetinho só seu</h1>
+      <p class="intro">Tem uma cartinha aqui, mas ela só abre com um toque. Pode abrir, meu amor. ♡</p>
+      <button class="button" id="open-letter" type="button">Abrir bilhetinho 💌</button>
+
+      <article class="letter-paper" id="letter-paper" hidden>
+        <button class="secret-heart secret-heart--letter" type="button" aria-label="Encontrar o coração secreto no bilhetinho">♡</button>
+        <p>Oi, Cristal,</p>
+        <p>
+          Só queria deixar escrito que conhecer você foi uma das partes mais
+          bonitas da minha história. Espero conseguir te fazer sorrir tantas
+          vezes quanto você faz os meus dias melhores.
+        </p>
+        <p class="letter-signature">Com todo o meu carinho 💗</p>
+        <p class="secret-reveal" data-secret hidden>Você achou o coração do bilhete! Guarde junto com um beijo meu. 😘</p>
+      </article>
+
+      <p class="hint">Pista do coração: depois de abrir o bilhete, espreite um dos cantinhos dele. 💌</p>
+      <section class="collection" aria-label="Progresso dos corações secretos">
+        <p id="found-count">0 de 4 corações encontrados</p>
+        <div class="progress-track" role="progressbar" aria-label="Progresso dos corações secretos" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="all-found" id="all-found" hidden>Você encontrou todos! Segredo completo: Cristal, você é meu brilho favorito. 💎💗</p>
+        <p class="storage-note" id="storage-note" hidden></p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">feito com carinho, só pra você ♡</footer>
+</body>
+</html>

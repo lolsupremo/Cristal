@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5f5">
+  <title>Um caminho de carinho para Cristal ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html">💎 Cristal</a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="amorzinho.html">Carinho</a>
+      <a href="bilhetinho.html">Bilhetinho</a>
+      <a href="contador.html">Nosso tempo</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="card" aria-labelledby="title">
+      <button class="secret-heart secret-heart--home" type="button" aria-label="Encontrar o coração secreto da página inicial">♡</button>
+      <p class="eyebrow">uma missão de carinho</p>
+      <span class="hero-heart" aria-hidden="true">💗</span>
+      <h1 id="title">Oi, Cristal!</h1>
+      <p class="intro">
+        Preparei alguns cantinhos especiais para você. Em cada página tem
+        uma coisinha fofa e um coração escondido. Será que encontra todos?
+      </p>
+
+      <div class="page-grid">
+        <a class="page-tile" href="amorzinho.html">
+          <span class="tile-icon" aria-hidden="true">🧸</span>
+          <span class="tile-title">Cantinho do carinho</span>
+          <span class="tile-copy">Uma dose extra de amor</span>
+        </a>
+        <a class="page-tile" href="bilhetinho.html">
+          <span class="tile-icon" aria-hidden="true">💌</span>
+          <span class="tile-title">Bilhetinho secreto</span>
+          <span class="tile-copy">Tem uma cartinha esperando</span>
+        </a>
+        <a class="page-tile" href="contador.html">
+          <span class="tile-icon" aria-hidden="true">⏳</span>
+          <span class="tile-title">Nosso tempo</span>
+          <span class="tile-copy">Desde a primeira mensagem</span>
+        </a>
+      </div>
+
+      <p class="hint">Dica do coração desta página: procure na pontinha superior do cartão. ✨</p>
+      <p class="secret-reveal" data-secret hidden>Primeiro coração encontrado! Seu brilho deixa qualquer cantinho mais bonito. 💎</p>
+      <section class="collection" aria-label="Progresso dos corações secretos">
+        <p id="found-count">0 de 4 corações encontrados</p>
+        <div class="progress-track" role="progressbar" aria-label="Progresso dos corações secretos" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="all-found" id="all-found" hidden>Você encontrou todos! Segredo completo: Cristal, você é meu brilho favorito. 💎💗</p>
+        <p class="storage-note" id="storage-note" hidden></p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">feito com carinho, só pra você ♡</footer>
+</body>
+</html>

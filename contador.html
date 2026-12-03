@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5f5">
+  <title>Nosso tempo, Cristal ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contador">
+  <header class="site-header">
+    <a class="brand" href="index.html">💎 Cristal</a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="amorzinho.html">Carinho</a>
+      <a href="bilhetinho.html">Bilhetinho</a>
+      <a href="contador.html" aria-current="page">Nosso tempo</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="card" aria-labelledby="title">
+      <p class="eyebrow">um começo que eu guardo com carinho</p>
+      <span class="hero-heart" aria-hidden="true">⏳</span>
+      <h1 id="title">Desde a primeira mensagem</h1>
+      <p class="intro">O tempo desde aquela mensagem que te mandei, contado segundo a segundo. E ainda quero viver muitos momentos bonitos com você. 💗</p>
+
+      <div class="timer-card" aria-label="Tempo desde a primeira mensagem">
+        <button class="secret-heart secret-heart--timer" type="button" aria-label="Encontrar o coração secreto perto do relógio">♡</button>
+        <div class="timer-grid" id="timer-grid">
+          <div class="time-unit"><span class="time-value" data-unit="days">0</span><span class="time-label">dias</span></div>
+          <div class="time-unit"><span class="time-value" data-unit="hours">00</span><span class="time-label">horas</span></div>
+          <div class="time-unit"><span class="time-value" data-unit="minutes">00</span><span class="time-label">minutos</span></div>
+          <div class="time-unit"><span class="time-value" data-unit="seconds">00</span><span class="time-label">segundos</span></div>
+        </div>
+        <p class="date-note">Contando desde 6 de agosto de 2026, às 14:02 — a primeira mensagem. 💌</p>
+        <p class="secret-reveal" data-secret hidden>Achou o coração do relógio! Cada segundo desde aquela mensagem valeu a pena. ⏳💖</p>
+      </div>
+
+      <p class="hint">Pista do coração: o relógio está guardando um segredinho num dos cantos. 😉</p>
+      <section class="collection" aria-label="Progresso dos corações secretos">
+        <p id="found-count">0 de 4 corações encontrados</p>
+        <div class="progress-track" role="progressbar" aria-label="Progresso dos corações secretos" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="all-found" id="all-found" hidden>Você encontrou todos! Segredo completo: Cristal, você é meu brilho favorito. 💎💗</p>
+        <p class="storage-note" id="storage-note" hidden></p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">feito com carinho, só pra você ♡</footer>
+</body>
+</html>

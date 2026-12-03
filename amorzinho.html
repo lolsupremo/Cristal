@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5f5">
+  <title>Um carinho para Cristal ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="amorzinho">
+  <header class="site-header">
+    <a class="brand" href="index.html">💎 Cristal</a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="amorzinho.html" aria-current="page">Carinho</a>
+      <a href="bilhetinho.html">Bilhetinho</a>
+      <a href="contador.html">Nosso tempo</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="card" aria-labelledby="title">
+      <button class="secret-heart secret-heart--love" type="button" aria-label="Encontrar o coração secreto perto do coração grande">♡</button>
+      <p class="eyebrow">feito pensando no seu sorriso</p>
+      <span class="hero-heart" aria-hidden="true">💗</span>
+      <h1 id="title">Oi, Cristal!</h1>
+      <p class="intro">
+        Se o dia estiver meio sem graça, fiz este cantinho para te lembrar
+        que você é a minha pessoa favorita. ♡
+      </p>
+
+      <div class="message-box" id="compliment" aria-live="polite">
+        Você merece um abraço bem apertado agora. (Considera-se abraçada!) 🫂
+      </div>
+
+      <div class="button-row">
+        <button class="button" id="compliment-button" type="button">Me distrai ✨</button>
+        <a class="button button-secondary" href="bilhetinho.html">Ler um bilhetinho 💌</a>
+      </div>
+
+      <p class="hint">Dica do coração: até o coração grandão guarda uma surpresinha. 💗</p>
+      <p class="secret-reveal" data-secret hidden>Você encontrou o coração do carinho! Meu lugar favorito é pertinho de você. 🧸💖</p>
+      <section class="collection" aria-label="Progresso dos corações secretos">
+        <p id="found-count">0 de 4 corações encontrados</p>
+        <div class="progress-track" role="progressbar" aria-label="Progresso dos corações secretos" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="all-found" id="all-found" hidden>Você encontrou todos! Segredo completo: Cristal, você é meu brilho favorito. 💎💗</p>
+        <p class="storage-note" id="storage-note" hidden></p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">feito com carinho, só pra você ♡</footer>
+</body>
+</html>
